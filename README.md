@@ -4,10 +4,13 @@
 ![Linguagem](https://img.shields.io/badge/JavaScript-ES5-F7DF1E)
 ![Sentinel-2](https://img.shields.io/badge/imagens-Sentinel--2%20SR-2E7D32)
 ![ERA5-Land](https://img.shields.io/badge/clima-ERA5--Land-0277BD)
+[![Aplicativo](https://img.shields.io/badge/aplicativo-abrir-34A853)](https://teste-508614.projects.earthengine.app/view/projetobolsaadvance360)
 
 Aplicação interativa para o monitoramento de talhões agrícolas com imagens de satélite reais. Permite selecionar um talhão, consultar as cenas Sentinel-2 disponíveis, visualizar índices de vegetação, comparar datas lado a lado e acompanhar a evolução da lavoura junto a dados de temperatura e precipitação.
 
-Executa diretamente no **Google Earth Engine Code Editor**, sem instalação.
+### [▶ Abrir o aplicativo](https://teste-508614.projects.earthengine.app/view/projetobolsaadvance360)
+
+Versão publicada no Earth Engine: abre direto no navegador, sem instalação e sem precisar de conta. Para rodar ou modificar o código, use o **Google Earth Engine Code Editor** (veja [Primeiros passos](#primeiros-passos)).
 
 ---
 

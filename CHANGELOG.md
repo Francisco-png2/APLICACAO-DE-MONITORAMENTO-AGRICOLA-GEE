@@ -14,6 +14,7 @@
 - O aplicativo publicado recebeu permissão de leitura da coleção e passou a usá-la como fonte principal (*Talhões da propriedade*), no lugar da tabela antiga que continha apenas o Campo Nativo.
 - O import duplicado (`table2`/`table3`) foi removido.
 - O aplicativo abre no Campo Nativo e permite escolher qualquer um dos quatro talhões em **Selecionar talhão importado**.
+- Link do aplicativo publicado: <https://teste-508614.projects.earthengine.app/view/projetobolsaadvance360>
 
 ## 2.0.0
 
