@@ -1,5 +1,20 @@
 # Histórico de versões
 
+## 2.1.0
+
+### Adicionado
+- Classificação K-means (3 classes, bandas B2, B3, B4, B8, B11 e B12) com um único modelo para as duas datas e classes ordenadas por NDVI, ativada e desativada por botão.
+- Mapa de diferenças entre as datas (*Ganho*, *Sem mudança*, *Perda*), com área em hectares e porcentagem de cada classe.
+
+### Alterado
+- Comparação sempre em cortina deslizante; o botão de alternar para quadros lado a lado foi removido.
+
+### Publicação no Earth Engine
+- Os quatro talhões da propriedade foram reunidos na coleção `talhoes_campo_4`, com nomes e áreas conferidos no aplicativo.
+- O aplicativo publicado recebeu permissão de leitura da coleção e passou a usá-la como fonte principal (*Talhões da propriedade*), no lugar da tabela antiga que continha apenas o Campo Nativo.
+- O import duplicado (`table2`/`table3`) foi removido.
+- O aplicativo abre no Campo Nativo e permite escolher qualquer um dos quatro talhões em **Selecionar talhão importado**.
+
 ## 2.0.0
 
 ### Adicionado
